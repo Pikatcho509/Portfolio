@@ -38,6 +38,23 @@ import bsJwet from "../assets/projects/bwasech/jwet.webp";
 import bsDomino from "../assets/projects/bwasech/domino.webp";
 import bsEchek from "../assets/projects/bwasech/echek.webp";
 import bsKazino from "../assets/projects/bwasech/kazino.webp";
+import bsMopyon from "../assets/projects/bwasech/mopyon.webp";
+import bsLido from "../assets/projects/bwasech/lido.webp";
+import bsDamye from "../assets/projects/bwasech/damye.webp";
+import bsWosle from "../assets/projects/bwasech/wosle.webp";
+import bsDominoUs from "../assets/projects/bwasech/dominous.webp";
+import bsRegle from "../assets/projects/bwasech/regle.webp";
+
+import jtCard from "../assets/projects/jeretanw/card.webp";
+import jtAkey from "../assets/projects/jeretanw/akey.webp";
+import jtJodi from "../assets/projects/jeretanw/jodi.webp";
+import jtTach from "../assets/projects/jeretanw/tach.webp";
+import jtTablo from "../assets/projects/jeretanw/tablo.webp";
+import jtMatris from "../assets/projects/jeretanw/matris.webp";
+import jtKal from "../assets/projects/jeretanw/kal.webp";
+import jtFocus from "../assets/projects/jeretanw/focus.webp";
+import jtMobile from "../assets/projects/jeretanw/mobile.webp";
+import jtLogin from "../assets/projects/jeretanw/login.webp";
 
 /**
  * Chak pwoje pale tèt li: kisa li ye, ki pwoblèm li rezoud, ak ki teknoloji
@@ -71,14 +88,62 @@ export const projects = [
       { src: bsDevinet, caption: "Yon kesyon nan yon estasyon — Tim tim? Bwa sèch!" },
       { src: bsJodi, caption: "Devinèt Jodi a" },
       { src: bsJwet, caption: "8 jwèt lakay, 3 nivo" },
+      { src: bsRegle, caption: "Règ chak jwèt esplike an Kreyòl" },
       { src: bsDomino, caption: "Domino kont bot la" },
+      { src: bsDominoUs, caption: "Domino ameriken: konte pwen, rive 500" },
+      { src: bsMopyon, caption: "Mopyon: aliyen 5 pou genyen" },
       { src: bsEchek, caption: "Echèk" },
+      { src: bsDamye, caption: "Damye" },
+      { src: bsLido, caption: "Lido" },
+      { src: bsWosle, caption: "Wòslè" },
       { src: bsKazino, caption: "Kazino" },
     ],
     links: [
       {
         label: "Jwe kounye a",
         href: "https://bwa-sech.pages.dev/",
+        primary: true,
+      },
+    ],
+  },
+
+  {
+    id: "jeretanw",
+    title: "Jere Tanw",
+    kind: "Pwodiktivite",
+    year: "2026",
+    tagline: "Jere tan w. Viv pi lejè.",
+    description:
+      "Yon aplikasyon pou elèv, etidyan ak pwofesyonèl òganize jounen yo: tach, orè, sesyon konsantrasyon, abitid ak nòt, tout nan yon sèl kote. Ou ekri yon tach jan ou ta di l — « Etidye demen 3pm #lekòl p1 » — epi app la konprann dat la, lè a, pwojè a ak priyorite a pou kont li.",
+    problem:
+      "Anpil moun ap jongle lekòl, travay ak lavi lakay san yo pa wè tout sa yo gen pou fè. Jere Tanw montre yo sa ki pi enpòtan kounye a, an Kreyòl, san yo pa bezwen yon zouti konplike.",
+    highlights: [
+      "Ekri natirèl: dat, lè, #pwojè ak priyorite (p1, p2) detekte otomatikman",
+      "« Kisa pou m fè kounye a? »: app la mete tach ki pi ijan an devan",
+      "Twa fason pou wè tach yo: Lis, Tablo (Pou fè / Ap fèt / Fini) ak Matris ijan/enpòtan",
+      "Kalandriye semèn ak kont a rebou",
+      "Focus (Pomodoro) mare ak yon tach: 25 min travay, 5 min poz",
+      "Abitid, nòt ak paj Pwogrè ak seri jou youn dèyè lòt",
+      "4 lang (Kreyòl, Français, English, Español), mòd klè/fonse",
+      "Konekte ak Google oswa imèl, oswa eseye l san kont; senkronize sou tout aparèy epi li mache san koneksyon",
+    ],
+    tags: ["React", "Vite", "Firebase", "PWA", "Offline", "i18n"],
+    image: jtCard,
+    gallery: [
+      { src: jtAkey, caption: "Paj akèy la" },
+      { src: jtJodi, caption: "Jodi a: sa pou w fè kounye a" },
+      { src: jtTach, caption: "Tach yo an lis, ak pwojè" },
+      { src: jtTablo, caption: "Tablo: Pou fè, Ap fèt, Fini" },
+      { src: jtMatris, caption: "Matris ijan / enpòtan" },
+      { src: jtKal, caption: "Kalandriye semèn nan" },
+      { src: jtFocus, caption: "Mòd Focus (Pomodoro)" },
+      { src: jtMobile, caption: "Sou telefòn" },
+      { src: jtLogin, caption: "Koneksyon ak Google, imèl, oswa san kont" },
+    ],
+    links: [
+      {
+        label: "Eseye l",
+        href: "https://jere-tanw.pages.dev/",
         primary: true,
       },
     ],

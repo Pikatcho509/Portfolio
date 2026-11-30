@@ -29,11 +29,61 @@ import dnjEnskripsyon from "../assets/projects/drivenojutsu/enskripsyon.webp";
 import dnjLogin from "../assets/projects/drivenojutsu/login.webp";
 import dnjMobile from "../assets/projects/drivenojutsu/mobile.webp";
 
+import bsCard from "../assets/projects/bwasech/card.webp";
+import bsAkey from "../assets/projects/bwasech/akey.webp";
+import bsWout from "../assets/projects/bwasech/wout.webp";
+import bsDevinet from "../assets/projects/bwasech/devinet.webp";
+import bsJodi from "../assets/projects/bwasech/jodi.webp";
+import bsJwet from "../assets/projects/bwasech/jwet.webp";
+import bsDomino from "../assets/projects/bwasech/domino.webp";
+import bsEchek from "../assets/projects/bwasech/echek.webp";
+import bsKazino from "../assets/projects/bwasech/kazino.webp";
+
 /**
  * Chak pwoje pale tèt li: kisa li ye, ki pwoblèm li rezoud, ak ki teknoloji
  * li bati. `links` se yon lis paske gen pwoje (FCJ) ki gen plis pase yon app.
  */
 export const projects = [
+  {
+    id: "bwasech",
+    title: "Bwa Sèch!",
+    kind: "Jwèt / Kilti",
+    year: "2026",
+    tagline: "Tim tim? Devinèt, pwovèb ak jwèt lakay — sou telefòn ou.",
+    description:
+      "Yon app jwèt 100% an Kreyòl ki mete kilti ayisyen an nan pòch moun. Ou monte nan yon Wout Tap-Tap estasyon pa estasyon — devinèt, pwovèb, mizik, manje, istwa — ak yon Devinèt Jodi a chak jou. Bò kote sa, gen 8 jwèt lakay pou jwe kont yon bot: domino, domino ameriken, kazino, echèk, damye, lido, mopyon ak wòslè.",
+    problem:
+      "Devinèt ak jwèt lakay se yon pati nan nanm peyi a, men pa gen anpil app ki fèt pou yo, an Kreyòl, pou moun ki la ak moun ki lòt bò dlo. Bwa Sèch fè yo vin yon jwèt ou retounen chak jou.",
+    highlights: [
+      "Wout Tap-Tap la: 5 wout (Lakou, Katye, Mache, Gwo Vil, Dyaspora), etwal pou louvri wout kap vini an, ak tit tankou « Chofè Tap-Tap » oswa « Gwo Zotobre »",
+      "Devinèt Jodi a: yon sèl devinèt pa jou, 3 esè",
+      "8 jwèt lakay kont yon bot ak 3 nivo (Fasil, Mwayen, Fò), ak règ chak jwèt esplike an Kreyòl",
+      "Envite yon zanmi jwe an tan reyèl ak yon lyen oswa yon kòd, ak notifikasyon sou telefòn",
+      "Lakou Kòb (18 an oswa plis): jwèt pou kòb ak MonCash/NatCash, chak pati verifye ak yon kòd SHA-256 pou pèsonn pa ka triche",
+      "Zouti jwe ak responsablite: limit ak pòz pou bloke tèt ou",
+      "Li enstale sou telefòn kòm PWA",
+    ],
+    tags: ["React", "Vite", "Supabase", "PWA", "Realtime", "MonCash / NatCash"],
+    image: bsCard,
+    gallery: [
+      { src: bsAkey, caption: "Paj akèy la" },
+      { src: bsWout, caption: "Wout Tap-Tap la: estasyon ak etwal" },
+      { src: bsDevinet, caption: "Yon kesyon nan yon estasyon — Tim tim? Bwa sèch!" },
+      { src: bsJodi, caption: "Devinèt Jodi a" },
+      { src: bsJwet, caption: "8 jwèt lakay, 3 nivo" },
+      { src: bsDomino, caption: "Domino kont bot la" },
+      { src: bsEchek, caption: "Echèk" },
+      { src: bsKazino, caption: "Kazino" },
+    ],
+    links: [
+      {
+        label: "Jwe kounye a",
+        href: "https://bwa-sech.pages.dev/",
+        primary: true,
+      },
+    ],
+  },
+
   {
     id: "raboutik",
     title: "The Ra Boutik",

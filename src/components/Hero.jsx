@@ -1,13 +1,19 @@
 import { motion } from "framer-motion";
 
 import { whatsappLink } from "../data/site";
+import { projects } from "../data/projects";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { IconArrowRight } from "./Icons";
 
+// Chif yo soti nan lis pwoje yo, konsa yo toujou kòrèk lè w ajoute yon pwoje.
+const onPlayStore = projects.filter((p) =>
+  p.links.some((l) => l.href.includes("play.google.com")),
+).length;
+
 const facts = [
-  { value: "7+", label: "pwoje livre" },
-  { value: "6", label: "platfòm an liy" },
-  { value: "1", label: "app sou Google Play" },
+  { value: String(projects.length), label: "pwoje livre, tout an liy" },
+  { value: String(projects.length - onPlayStore), label: "platfòm web" },
+  { value: String(onPlayStore), label: "app sou Google Play" },
 ];
 
 export default function Hero() {
